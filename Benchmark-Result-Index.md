@@ -1,0 +1,1 @@
+- [first file-based benchmark result of the 23 processable tpc-ds queries](https://docs.google.com/spreadsheets/d/1RxI8scmJl7gvH3FQ7_0L2xOjezqYkS_eWtBDE7Cftug)
