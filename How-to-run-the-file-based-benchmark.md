@@ -1,4 +1,4 @@
-First, generate the TPC-DS data and all required TPC-DS queries by following [these steps](https://github.com/hyrise/hyrise-mp19/wiki/How-to-use-the-TPC-DS-tools).
+First, generate the TPC-DS data and all required TPC-DS queries by following [these steps](https://github.com/hyrise-mp/hyrise/wiki/How-to-use-the-TPC-DS-tools).
 Copy the generated tables into `resources/benchmark/tpcds/tables/` and the queries to `resources/benchmark/tpcds/queries/`.
 Change the file endings of the tables from `.dat` to `.csv`:
 ```
