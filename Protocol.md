@@ -1,0 +1,237 @@
+## 2019-05-22
+
+**Teilnehmer**:
+- MP-Team
+- Jan
+- Markus
+- Moritz
+
+**TOP 1: Aktuelle Baustellen**
+
+- Eine Column mit verschiedenen Aliases: IDs für Expressions sind nicht wünschenswert. Das Problem soll von hinten angegangen werden: Welche Informationen braucht der Alias-Node, um eine Spalte (z. B. COUNT(*)) als mehrere Spalten darzustellen?
+- AggregateResult um ein current_secondary_aggregate zu erweitern ist nicht die eleganteste Lösung. Da jedoch parallel Moritz an einer neuen Implementierung der Aggregate arbeitet, ist es hier nicht sinnvoll weiterhin Zeit in die Implementierung einer eleganteren Lösung zu stecken.
+- Ein PR für den TableBuilder soll gestellt werden, auch, wenn die Null-Value-Funktionalität derzeit nicht genutzt wird.
+- Julian, Jan und Markus setzen sich zusammen und reden über den Blog-Artikel. Diese Woche soll der erste veröffentlicht werden, in der nächsten Woche der Zweite.
+
+## 2019-05-17
+
+**Teilnehmer:**
+- MP-Team
+- Jan
+
+**TOP 1: Fortschritt der letzten zwei Wochen**
+ - Hyrise-Feature (done): Implementierung File-Based TPC-DS
+ - Offline query verification mithilfe von Postgres, händisch
+ - Anpassung der Queries: Nicht alle konnten von Postgres verarbeitet werden, deshalb wurden einige wenige Query-Templates leicht verändert --> der aktuelle Query-Satz (99 Q.) kann von Postgres verarbeitet werden
+ - Analyse der Queries: Welche können verarbeitet und verifiziert werden? siehe Pipeline
+ - SQLite verification (done): Hinzufügen von Inidizes für Primary- und Foreign keys
+ - SQLite verification (done): Vergleich Actual table & expected table: Vergleich der Spalten-Namen ist nun case-insensitive
+ - Hyrise-Feature (done): `SUBSTR`: remove spaces in column name `SUBSTR(x, y, z)` --> `SUBSTR(x,y,z)`
+ - Hyrise-Feature (in progress): Same Aggregation Alias for Different Aggregates (#38): Vermutlich viel Aufwand für wenig Funktionalität
+   - Jan: Implementieren, wenn Aufwand gering ist
+ - Hyrise-Feature (in progress): `STDDEV_SAMP`
+ - Hyrise-Feature (in review): Allow reference to original column name with alias
+ - Hyrise-Feature (in progress): Data-Generator --> `TableBuilder` muss angepasst werden, Unterstützung von Null-Values
+ - Blog post (done): TPC-DS
+   - Jan: Er und Markus geben noch detailliertes Feedback
+ - Parser-Intro für Julian von Moritz
+ - Parser-Feature (in progress): `WITH`
+
+**TOP 2: Verification**
+- TPC-DS bietet Resultset; hierbei muss jedoch jedes Result einer Query manuell angepasst werden (Hauptaufwand). Jedoch gibt es bereits online verfügbare Versionen, in denen die Parameter bereits eingetragen wurden.
+   - Jan: Es ist sinnvoll, das zu nutzen.
+
+**TOP 3: PR an `hyrise/hyrise` stellen können**
+- Jan: Unser Repo wird Public gemacht
+   - [x] README anpassen
+   - [ ] Viele kleine PRs stellen
+
+
+
+## 2019-05-08
+**Teilnehmer:**
+- Pascal
+- Julian
+- Marcel
+- Moritz
+
+**Themen**
+- Ergebnisvalidierung: verwenden **sqlite**, da einfacher, und nicht postgres
+- Baustellen: 
+  - SQL parser features
+  - hyrise features
+  - performance
+  - correctness
+- Ressourcen in Sachen SQL (Empfehlung Moritz): [CMU Database Group, youtube.com](https://www.youtube.com/channel/UCHnBsf2rH-K7pn09rb3qvkA)
+- Angebot von Moritz: Gemeinsam ein Feature im SQL Parser implementieren (z.B. `WITH`)
+
+
+
+## 2019-05-02
+**Teilnehmer:**
+- Pascal
+- Julian
+- Marcel
+- Markus
+- Jan
+- Moritz
+
+**Topics**
+- Alibaba hat TPC-DS Zahlen veröffentlicht
+
+- SQL-Queries:
+  - Zunächst: SQL-Files einmalig generieren und wiederverwenden.
+  - Zu gegebener Zeit vielleicht: *"hardcoded queries"* à la TPC-H zur Beschleunigung
+  - Moritz guckt sich 'WITH'-Support an und implementiert es eventuell direkt
+- Datengenerierung: Nicht zu viel Zeit investieren!
+- Bis zum nächsten Treffen: 
+  - [ ] _Zahlen_ liefern → Liste:
+    - Welche Queries laufen?
+    - Query-Performance
+
+
+## 2019-04-26 #2 - Parallelization / master thesis Leander
+Teilnehmer:
+- Pascal (Protokollant)
+- Jonathan
+- Julian
+- Marcel
+- Markus
+- Jan
+- Leander
+- Toni
+
+#### tools
+- see hyrise wiki on performance evaluation
+- see Leander's master thesis for more tools
+- Intel VTune Amplifier 
+- c++filt for demangling
+- Intel memory latency checker
+- pcm - performance counter monitor
+
+
+
+## 2019-04-26 #1
+Teilnehmer:
+- Pascal (Protokollant)
+- Jonathan 
+- Julian (Moderator)
+- Marcel
+- Markus
+- Jan
+
+#### Wöchentliches Meetings mit Betreuern
+- grundsätzlich mittwochs 10:00 (ab 22.5.)
+- am 2.5. um 10:00
+- am 8.5. Treffen entfällt
+- am 17.5. um 10:00 - Einladung
+- 22.5. - Einladung
+
+#### scale factor
+- system test for dbgen
+- cache binary tables for other tests
+
+#### file based benchmark
+- use atom/sublime with multi cursor support to get name and type for all tables
+
+#### TPC-DS paper
+- refresh/update data not considered for now
+- use existing benchmark runner option --clients to simulate multiple query streams
+- final tpc-ds score not that important for us, focus on isolated queries
+
+#### query analysis
+- date + 14 days - not important. for tpch: done in query generator
+
+#### Podium
+- 1.7. 17:00 HS1
+- 5 min pro Projekt
+- erste Ergebnisse präsentieren
+
+#### Scrum
+- unterstützt explorativen Charakter des Masterprojekts nicht so gut
+- Betreuer können nicht die Rolle des product owners übernehmen
+
+
+
+
+
+## 2019-04-17 #2
+Teilnehmer:
+- Pascal 
+- Jonathan (Moderator)tpcds
+- Julian
+- Marcel (Protokollant)
+
+#### Rollen während eines Meetings
+- Protokollant und Moderator werden spontan vor den einzelnen Meetings festgelegt
+- Für das Protokoll wird eine Wiki-Page genutzt, die mit jedem Meeting wächst
+- Ein Template wird für jedes Meeting genutzt
+
+#### Wiki
+- wir nutzten das Wiki als zentrale Sammelstelle für relevante Links (Kommunikations-Channel, Literaturreferenzen)
+- im Wiki wird es einen Bereich geben, in dem TPC-DS-relevante Inhalte verlinkt werden
+
+#### Literatur-Recherche
+- bei jedem Sprint soll sich ein Paper angeschaut werden
+- potentiell wertvolle Papers sollen direkt im Wiki verlinkt werden. Dies macht es für den nächsten Untersuchenden einfacher, ein Paper auszuwählen.
+
+#### Projekt-Prozess
+- wir nutzen Scrum
+- Product-Owner: Markus oder Jan
+- Scrum-Master: Jonathan
+- TODOs, die nicht Code-related sind, werden als Note im Github-Projekt-Board eingetragen.
+- wir nutzen 2-Wochen-Sprints. Der aktuelle geht noch bis 03.05.2019
+- Freitag ist das Ende der Woche. Sprints enden freitags.
+- Wir nutzen GitFlow als Branching-Modell, jedoch ohne den `develop`-Branch
+- der sekundäre Name eines Branches bildet sich wie folgt: `(Issue No.)_(Namens-Initialien)_(beschreibender Name)`
+- Merges in den Master geschehen ausschließlich per Pull-Requests
+
+#### Regelmäßige Meetings
+- Mittwoch, 9:00 - 12:30 Uhr
+- Freitag, 9:00 - 15:00 Uhr 
+
+## 2019-04-17 #1 
+Teilnehmer:
+- MPT (Master-Projekt-Team)
+- Markus
+- Matthias
+- Moritz
+
+#### TPC-DS
+- FETCH wird im TPC-DS verwendet. Ist es identisch zu LIMIT? LIMIT war lange eine Erweiterung des SQL Standards und in Hyrise implementiert.
+- DB-Dialekt: Postgres (!) oder MySQL (?) verwenden
+- Schauen, was der SQL Parser aktuell verarbeiten kann
+- Welche Queries werden aktuell unterstüzt?
+- Welche Queries benötigen welche Funktionalitäten? Matrix erstellen.
+- CSV generieren aus DB-Gen. Dieses generiert uns eine TBL-Datei. Die vom TPC-DS Generator erstellten Tabellen können wir aus Hyrise exportieren in CSV Datei. Somit haben wir 2 CVS Dateien, die gleich sein sollen.
+- TPC H Table generator.
+
+#### Orga
+- Regelmäßigen Termin finden
+- Resourcen definieren
+- Ergebnisse dokumentieren
+- Regelmäßig Blog füllen
+- Wir sollten uns die Blog-Posts anschauen
+- Wir probieren, das Wiki für die Protokolle zu nutzen: Markdown
+
+## Kickoff Notes
+
+### Ziele der Veranstaltung
+
+* Zwischenpräsentation
+* Endpräsentation: Hoher Stellenwert
+* Posts im Hyrise-Blog (ca. alle 2-3 Wochen)
+* *Optional:* Erstellung eines Papers
+
+Keine Ausarbeitung!
+
+### Projektfahrplan
+
+1. TPC-DS Benchmark ans Laufen bekommen
+2. Spezialisierung vornehmen: z.B. Parallelisierung, SQL, Optimizer...
+3. Zwischenpräsentation → Feature-Matrix
+4. tbd..
+
+### Tipps
+
+* Dokumentieren, falls man sich vom Standard wegbewegt
