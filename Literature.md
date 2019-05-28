@@ -1,0 +1,7 @@
+## Papers
+| Issue | Title |
+|:-----:|-------|
+||[2014: Design and implementation of a real-time interactive analytics system for large spatio-temporal data](https://dl.acm.org/citation.cfm?id=2733079)|
+|[#20](https://github.com/hyrise-mp/hyrise/issues/20)|[2007: Why you should run TPC-DS: a workload analysis](http://www.tpc.org/tpcds/presentations/tpcds_workload_analysis.pdf)|
+|[#7](https://github.com/hyrise-mp/hyrise/issues/7)|[2006: The making of TPC-DS](https://dl.acm.org/citation.cfm?id=1164217)|
+|[#8](https://github.com/hyrise-mp/hyrise/issues/8)|[1985: A Measure of Transaction Processing Power](https://www.hpl.hp.com/techreports/tandem/TR-85.2.pdf)|
