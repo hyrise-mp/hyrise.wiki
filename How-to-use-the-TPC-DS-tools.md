@@ -1,7 +1,9 @@
 ## Setup
 ```
 sudo apt install bison flex
+```
 add 'define _END = "";' to all dialect templates (db2.tpl, netezza.tpl, oracle.tpl, sqlserver.tpl)
+```
 cd tpc-ds-tool-v2.10.1rc3/tools && make
 ```
 
