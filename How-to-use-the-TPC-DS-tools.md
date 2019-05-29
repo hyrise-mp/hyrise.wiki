@@ -18,7 +18,6 @@ mkdir generated_data
 ## Generate only query1 into file called query_0.sql
 ```
 mkdir generated_queries
-cd tools/
 ./dsqgen -template query1.tpl -directory ../query_templates -dialect netezza -scale 1 -output_dir ../generated_queries -verbose Y
 ```
 
