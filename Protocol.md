@@ -27,8 +27,8 @@
 * Aggregate Sort implementiert
 
 ### TOP 4: Paper durchgearbeitet
-* *Why you should run TPC-DS: A workload analysis*
-* Summary erstellt
+* *Why you should run TPC-DS: A workload analysis*, 2007
+* Jonathan hat eine Summary erstellt (→ Slack)
 
 
 ### TOP 5: Queries & Verifikation
