@@ -7,31 +7,31 @@
 - Moritz
 
 
-### TOP 1: Repo
+#### TOP 1: Repo
 * Neues Repo in neuer Org *hyrise-mp*: 
 * Altes Repo weitgehend vollständig migriert
 → Pull-Requests können nun gestellt werden
 
 
-### TOP 2: Table Builder
+#### TOP 2: Table Builder
 
 * TableBuilder für TPC-DS angepasst
 	* NULL value support eingebaut
 
 
-### TOP 3: Features
+#### TOP 3: Features
 
 * SQL Parser: `WITH` implementiert
 * Aliases fertig
 * Standard-Abweichung weitgehend fertig
 * Aggregate Sort implementiert
 
-### TOP 4: Paper durchgearbeitet
+#### TOP 4: Paper durchgearbeitet
 * *Why you should run TPC-DS: A workload analysis*, 2007
 * Jonathan hat eine Summary erstellt (→ Slack)
 
 
-### TOP 5: Queries & Verifikation
+#### TOP 5: Queries & Verifikation
 * Queries für Scale-Faktor 1 hinterlegen
 	*  offizielle Substitution Parameter für Validierung verwenden
 	*  Formatiert
@@ -40,14 +40,14 @@
 	* Tabellen-Generator Seed?
 
 
-### Ziele für nächste Woche
+#### Ziele für nächste Woche
 
 * Blog Post #1 fertigstellen
 * TableBuilder fertigstellen
 * SQL Translator: WITH einbinden
 * Aliases
 
-### Feedback
+#### Feedback
 
 * PR-Liste im Hyrise-Repo soll aufgeräumt bleiben, nur stellen wenn fertig
 	* PRs genau reviewen
