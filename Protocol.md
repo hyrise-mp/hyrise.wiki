@@ -100,7 +100,7 @@
 **TOP 3: PR an `hyrise/hyrise` stellen können**
 - Jan: Unser Repo wird Public gemacht
    - [x] README anpassen
-   - [ ] Viele kleine PRs stellen
+   - [x] Viele kleine PRs stellen
 
 
 
@@ -141,7 +141,7 @@
   - Moritz guckt sich 'WITH'-Support an und implementiert es eventuell direkt
 - Datengenerierung: Nicht zu viel Zeit investieren!
 - Bis zum nächsten Treffen: 
-  - [ ] _Zahlen_ liefern → Liste:
+  - [x] _Zahlen_ liefern → Liste:
     - Welche Queries laufen?
     - Query-Performance
 
