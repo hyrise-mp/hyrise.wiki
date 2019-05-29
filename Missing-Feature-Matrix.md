@@ -1,7 +1,5 @@
 In this investigation, the 99 example queries generated with netezza dialect are tried to be parsed by the hyrise/sql-parser (used [version](https://github.com/hyrise/sql-parser/commit/ab1e6b419292dfff2162e00a3e8a614b851c6ed4)).
 
-[Overview matrix](https://docs.google.com/spreadsheets/d/1kc27dltIaQjYOdfo_kZpT_ODmkjCnNyUaDiEdzlil7M/edit#gid=2084545733)
-
 ### Query 1
 ```sql
 with customer_total_return as
