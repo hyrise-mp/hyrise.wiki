@@ -1,3 +1,59 @@
+## 2019-05-29
+
+**Teilnehmer**:
+- MP-Team
+- Markus
+- Jan
+- Moritz
+
+
+### TOP 1: Repo
+* Neues Repo in neuer Org *hyrise-mp*: 
+* Altes Repo weitgehend vollständig migriert
+→ Pull-Requests können nun gestellt werden
+
+
+### TOP 2: Table Builder
+
+* TableBuilder für TPC-DS angepasst
+	* NULL value support eingebaut
+
+
+### TOP 3: Features
+
+* SQL Parser: `WITH` implementiert
+* Aliases fertig
+* Standard-Abweichung weitgehend fertig
+* Aggregate Sort implementiert
+
+### TOP 4: Paper durchgearbeitet
+* *Why you should run TPC-DS: A workload analysis*
+* Summary erstellt
+
+
+### TOP 5: Queries & Verifikation
+* Queries für Scale-Faktor 1 hinterlegen
+	*  offizielle Substitution Parameter für Validierung verwenden
+	*  Formatiert
+* Queries für höhere Scale-Faktoren erstmal nicht einbinden/betrachten
+* Verifikation: Query Templates mit offiziellen Substitution Parametern auf Github
+	* Tabellen-Generator Seed?
+
+
+### Ziele für nächste Woche
+
+* Blog Post #1 fertigstellen
+* TableBuilder fertigstellen
+* SQL Translator: WITH einbinden
+* Aliases
+
+### Feedback
+
+* PR-Liste im Hyrise-Repo soll aufgeräumt bleiben, nur stellen wenn fertig
+	* PRs genau reviewen
+* Performance Analyse der 18 Queries, die schon laufen.
+	* TPC-DS Query-Laufzeiten von PostgreSQL zu Rate ziehen → Jan fragen
+
 ## 2019-05-22
 
 **Teilnehmer**:
