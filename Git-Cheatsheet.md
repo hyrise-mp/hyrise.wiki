@@ -1,12 +1,14 @@
 # Git Workflows
 ## Feature Branches
 ### Create feature-branch in Fork from current upstream/master
-**Approach A**
+
+* **Approach A**
 ```git
 git fetch https://github.com/hyrise/hyrise.git master
 git checkout -b <FEATURE_BRANCH_NAME>
 ```
-**Approach B**
+
+* **Approach B**
 
 Add a hyrise/hyrise as a new remote (only once)
 ```git
