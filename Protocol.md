@@ -1,3 +1,23 @@
+## 2019-06-05
+
+**Teilnehmer**:
+- MP-Team
+- Markus
+- Jan
+- Moritz
+
+#### TOP 1: Fortschritt
+- Column Comparison, bereits im Master
+- STDDEV: Aktuell verwendete Formel ist ungenau, Implementierung des Welford's Online Algorithm
+- File-based Benchmark: Feedback muss eingepflegt werden
+- Aliases: Feedback wird aktuell eingepflegt
+- Verification: Die Queries, die laut SQLite leere Ergebnisse liefern, sollen mit dem TPC-DS Antwort-Set überprüft werden. Hier reicht es, händisch die relevanten Queries zu prüfuen. Dies muss architektonisch nicht schön sein
+- Table Builder: Feedback wird aktuell eingepflegt, sollte bald gemergt werden können.
+- Medium Article: Draft ist fertig, Markus und Jan haben zwei kleine Punkte, die noch eingepflegt werden sollen.
+
+#### TOP 2: Messungen
+- Wir sollen anfangen Messungen durchzuführen: Erntet die low-hanging fruits!
+
 ## 2019-05-29
 
 **Teilnehmer**:
