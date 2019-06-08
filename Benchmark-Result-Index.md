@@ -30,7 +30,6 @@ query_93.sql
 query_96.sql
 query_99.sql
 ```
-
-
+https://docs.google.com/spreadsheets/d/1kLQsY0ZAqq0r6qVbFXgeff1p78nbXw1WMGq_k3KZBrY/edit?usp=sharing
 
 - [first file-based benchmark result of the 23 processable tpc-ds queries](https://docs.google.com/spreadsheets/d/1RxI8scmJl7gvH3FQ7_0L2xOjezqYkS_eWtBDE7Cftug)
