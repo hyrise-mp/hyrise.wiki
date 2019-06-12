@@ -6,4 +6,4 @@
 |[#7](https://github.com/hyrise-mp/hyrise/issues/7)|[2006: The making of TPC-DS](https://dl.acm.org/citation.cfm?id=1164217)|
 |[#8](https://github.com/hyrise-mp/hyrise/issues/8)|[1985: A Measure of Transaction Processing Power](https://www.hpl.hp.com/techreports/tandem/TR-85.2.pdf)|
 | |[2014: TPC-H Analyzed: Hidden Messages and Lessons
-Learned from an Influential Benchmark](https://link.springer.com/content/pdf/10.1007%2F978-3-319-04936-6_5.pdf)
+Learned from an Influential Benchmark](https://link.springer.com/content/pdf/10.1007%2F978-3-319-04936-6_5.pdf)|
