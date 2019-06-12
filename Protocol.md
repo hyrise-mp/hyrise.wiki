@@ -1,11 +1,11 @@
 ## 2019-06-12
 
-**Teilnehmer**:
+**Participants**:
 - MP-Team
 - Markus
 - Jan
 
-#### Fortschritt
+#### Progress
 - TODO: query 35 is slow -> try hacky optimization first, then fix SubQueryToJoinRule
 - jenkins failed on master -> just random network failure
 - TODO: dsdgen as submodule not as binary but with source files and CMakeLists.txt
