@@ -1,3 +1,24 @@
+## 2019-06-12
+
+**Teilnehmer**:
+- MP-Team
+- Markus
+- Jan
+
+#### Fortschritt
+- TODO: query 35 is slow -> try hacky optimization first, then fix SubQueryToJoinRule
+- jenkins failed on master -> just random network failure
+- TODO: dsdgen as submodule not as binary but with source files and CMakeLists.txt
+- TODO: upload 2nd medium article as draft, then request jan's feedback
+- 3rd medium article, 2 weeks after 2nd article is fine, first more benchmarks, fix query 35
+- TODO: use verification data and queries, sqlite verification with --validate (--verify?) only for queries that run without modification
+- validation is not done, qualification = verification
+
+#### Future Plans
+- TODO: intermediate presentation, 15 - 20 min, 26.6. 13:00
+
+
+
 ## 2019-06-05
 
 **Teilnehmer**:
