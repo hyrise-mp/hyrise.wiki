@@ -1,3 +1,20 @@
+## 2019-06-19
+
+**Participants**:
+- MP-Team
+- Jan
+
+#### Progress
+- clarify validation, qualification, verification confusion
+- build tpcds-tools from source (in third-party folder, no submodule) using CMake, disable warnings for tpcds tools if FullCI does not build them
+- remote debugging: everyone uses gdb over ssh
+- tpcds WITH queries don't run because of other problems, WITH might work fine
+
+#### Future Plans
+- intermediate presentation on 3rd July 11:00 20min, slides, eg. comparison complexity tpch tpcds
+
+
+
 ## 2019-06-12
 
 **Participants**:
