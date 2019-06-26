@@ -17,7 +17,7 @@
   - Looked into LQP for query 31
     - many redundancies
     - TODO: Do not execute the same Sub-LQP twice
-      - Hash LQPs, put them into unordered map, look if they have already been computed, diamond structure
+      - Hash LQPs, put them into an unordered map, look if they have already been computed, diamond structure
       - Also useful for TPC-H 15
 - Blacklist for File-Based Benchmark
 - CNT1, CNT2, CNT3
@@ -28,7 +28,6 @@
 - Blog Article #2 Released
 - WITH --> + 3 / 12 Queries
 - Intermediary Presentation
-- TODO: Look for ventilator on Amazon
 
 ## 2019-06-19
 
