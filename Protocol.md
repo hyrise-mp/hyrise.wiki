@@ -1,3 +1,8 @@
+## 2019-07-03: Midterm Presentation Feedback
+Teilplan wiederverwenden:
+- Hash-Werte für LQP-Teilbäume zu erstellen ist nur der erste Schritt, Hash-Werte sind nicht eindeutig: Wenn Hash-Werte gleich sind, müssen die Teilbäume noch auf Gleichheit geprüft werden
+- Duckdb.org: Werte und Pläne mit unseren vergleichen
+
 ## 2019-06-26
 
 **Participants**
