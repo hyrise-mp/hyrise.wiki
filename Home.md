@@ -1,6 +1,8 @@
 ## Links
 - [Hyrise Blog](https://medium.com/hyrise)
 
+### Google Docs (TODO)
+
 ### TPC-DS
 - [official TPC tools](http://www.tpc.org/tpc_documents_current_versions/current_specifications.asp)
 - [TPC-DS - dsqgen](https://gerardnico.com/data/type/relation/benchmark/tpcds/dsqgen)
