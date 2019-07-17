@@ -1,3 +1,14 @@
+## 2019-07-17
+**Participants**
+- MP-Team
+- Markus
+- Jan
+
+#### Progress
+- Q31: nicht zu viel Zeit in Literaturrecherche stecken
+- TODO: Termineinladung schicken / absagen
+
+
 ## 2019-07-03: Midterm Presentation Feedback
 - Teilplan wiederverwenden:
   - Hash-Werte für LQP-Teilbäume zu erstellen ist nur der erste Schritt, Hash-Werte sind nicht eindeutig: Wenn Hash-Werte gleich sind, müssen die Teilbäume noch auf Gleichheit geprüft werden
