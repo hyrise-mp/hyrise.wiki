@@ -1,7 +1,9 @@
 ## Links
 - [Hyrise Blog](https://medium.com/hyrise)
 
-### Google Docs (TODO)
+### Google Docs
+- [Feature Matrix](https://docs.google.com/spreadsheets/d/1kc27dltIaQjYOdfo_kZpT_ODmkjCnNyUaDiEdzlil7M/edit?usp=sharing)
+- [Benchmark results](https://docs.google.com/spreadsheets/d/1kLQsY0ZAqq0r6qVbFXgeff1p78nbXw1WMGq_k3KZBrY/edit#gid=1987090153)
 
 ### TPC-DS
 - [official TPC tools](http://www.tpc.org/tpc_documents_current_versions/current_specifications.asp)
