@@ -1,3 +1,13 @@
+## 2019-08-07
+**Participants**
+- MP-Team
+- Markus
+- Jan
+
+#### Progress
+- Q93: disable join ordering rule, try swapping joins; maybe increase cost estimation factor of multi predicate joins?
+- parallelization: vtune -> look for low hanging fruit, cost estimation later
+
 ## 2019-07-17
 **Participants**
 - MP-Team
