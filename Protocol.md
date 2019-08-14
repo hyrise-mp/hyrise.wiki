@@ -1,3 +1,21 @@
+## 2019-08-14
+**Participants**
+- MP-Team
+- Markus
+- Jan
+
+#### Progress
+- Q31: Teilbaum-Duplikat-Eliminierung, gelöst im LQP-Translator nach umfangreichen Versuchen auf Optimizer-Rule-Ebene.
+- Einarbeitung in Scheduling, Problematik: in einigen Operatoren werden leere Tasks erzeugt, die verarbeitet werden. Wenn der Task ausgeführt wird, returnt dieser sofort (leerer Task). Da diese leeren Tasks auch verarbeitet werden, ist dies unnötiger Overhead.
+- Table Generator: Speicherprobleme, Speicher-Bereiche werden nicht vollständig korrekt freigegeben. Aktuell ist unklar, welche Ursache dies hat oder um wie viel Speicher es sich tatsächlich handelt.
+- Q35: Umformulierung von OR zu UNION unter Verwendung von UnionPositions, Problematik: Projektion mit UnionPositions liefert falsche Ergebnisse; Zugriff auf eine spezifizierte Spalte resultiert in einem Out-Of-Range-Fehler (ColumnID nicht vorhanden). UnionPositions versucht auf eine Spalte mit ColumnID 2^16 zuzugreifen bei einer Tabelle mit 8 Spalten.
+
+#### Next Tasks: 
+- Untersuchen, ob Indexe die Performance verbessern können
+- Scheduling: Wie lange laufen die kleinen Tasks überhaupt? Das letzte MP-Projekt hat identifiziert, dass leere Tasks erstellt wurden. Dies wurde bereits behoben. Der nächste Schritt wäre nun, die kleinen Tasks direkt auszuführen.
+- Table Generator Memory Issue: psrecord nutzen, um zu schauen, wie sich über die Zeit der Speicherverbrauch verändert hat. Generiere die Daten -> Graph anschauen -> Speicher freigeben -> untersuchen, wie viel Speicher nicht freigegeben wurde.
+- Q35: Oben erläuterte Problematik fixen
+
 ## 2019-08-07
 **Participants**
 - MP-Team
