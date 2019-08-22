@@ -1,5 +1,19 @@
 ## 2019-08-14
 **Participants**
+- Jonathan
+- Julian
+- Pascal
+- Markus
+- Jan
+
+#### Progress
+- Q93: new join predicate ordering rule
+- vtune rumspielen
+- feedback Q35 einarbeiten
+
+
+## 2019-08-14
+**Participants**
 - MP-Team
 - Markus
 - Jan
