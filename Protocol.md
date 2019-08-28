@@ -1,4 +1,29 @@
-## 2019-08-14
+## 2019-08-28
+**Participants**
+- Jonathan
+- Marcel
+- Markus
+- Pascal
+
+#### Progress:
+- Table Generator PR is merged :tada:
+- Q93 konnte optimiert werden auf unter 0,5 Sekunden, betrachtung der Secondary-Prädikate
+- OR to UNION Q35 Optimierung
+
+#### TODOs:
+- Vortrag:
+- 30 Minuten Vortrag
+- Zwischenpräsentation ist schon einige Wochen her, wir sollten das Erzielte vom Beginn des Projekts bis zur Zwischenpräsi aufgreifen.
+ - TPC-DS allgemein
+ - Tooling
+ - ...
+- sehr kurz auf Schwierigkeiten mit gegebenen Artefakten eingehen
+  - use after free
+  - wall of shame (45.ans)
+- Präsentation soll bis zum 04.09. stehen
+- Outline sollte am besten schon in den nächsten Tagen stehen
+
+## 2019-08-21
 **Participants**
 - Jonathan
 - Julian
