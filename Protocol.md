@@ -1,3 +1,29 @@
+## 2019-09-04
+**Participants**
+- Jan
+- Jonathan
+- Julian
+- Marcel
+
+#### Progress:
+- Verifikation genauer angeschaut: 7 Queries sind hinzugekommen, 6 von dem PR hätten wir vor einem Monat ausführen können. Seit dem Alias-PR sind diese unterstützt.
+- Query 39: Im Query-Repo, von dem wir geforkt haben, sind kleine Änderungen vorhanden. In Query 39 gibt es einen Faktor 1, der mit einem Aggregations-Wert multipliziert wir. Diese Multiplikation ist nicht im Original-Template zu finden.
+- Parallelisierung: Weiterhin wurde sich mit vTune beschäftigt, hier gab es aber keinen großen Fortschritt: Viele Fehlermeldungen.
+- Validate-Operator ist einer der teuersten Blöcke im DS-Benchmark. Von Jan angesprochene Validate-Optimierung kann die Performance schon deutlich verbessern.
+- JoinPredicateReorderingRule: Estimation von mehreren Prädikaten eines Joins. Starke Performance-Verbesserung für Query 93. Die Regel braucht jedoch Cost Estimation, diese funktioniert aktuell nur für Inner-Equi-Joins.
+- JoinOrderBenchmark kann aktuell nicht durchgeführt werden. Dies liegt wahrscheinlich an dem TableGeneratorPR
+
+#### TODOs:
+- Bringen unsere drei Optimierungen bei diesen neuen 7 Queries Performance-Verbesserungen?
+- Dem Repo-Owner der Queries fragen, was er für Änderungen an den Queries gemacht hat.
+- vTune benötigt mehr Speicher. Dieser wird heute noch bereitgestellt und Julian schaut sich weiterhin die Parallelisierung an.
+- Nicht weiter mit Validate beschäftigen
+- Fix null-issue im JoinOrderBenchmark, der seit dem TableGenerator-PR vorhanden ist.
+- Fix issue #1814 
+- abstract_join_ordering_algorithm.cpp, line 54, 82 anpassen
+- Präsentation:
+ - WITH query be memoization erwähnen
+ - Auf Herausforderungen eingehen, jedoch nicht Formatierungs-Probleme eingehen
 ## 2019-08-28
 **Participants**
 - Jonathan
