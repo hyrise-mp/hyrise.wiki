@@ -20,7 +20,7 @@
 - vTune benötigt mehr Speicher. Dieser wird heute noch bereitgestellt und Julian schaut sich weiterhin die Parallelisierung an.
 - Nicht weiter mit Validate beschäftigen
 - Fix null-issue im JoinOrderBenchmark, der seit dem TableGenerator-PR vorhanden ist.
-- Fix issue [#1814](www.github.com/hyrise/hyrise/issues/1814)
+- Fix issue [#1768](https://www.github.com/hyrise/hyrise/issues/1768)
 - abstract_join_ordering_algorithm.cpp, line 54, 82 anpassen
 - Präsentation:
   - WITH query in Memoization-Part erwähnen
