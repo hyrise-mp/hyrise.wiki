@@ -22,8 +22,8 @@
 - Fix issue #1814 
 - abstract_join_ordering_algorithm.cpp, line 54, 82 anpassen
 - Präsentation:
- - WITH query be memoization erwähnen
- - Auf Herausforderungen eingehen, jedoch nicht Formatierungs-Probleme eingehen
+  - WITH query be memoization erwähnen
+  - Auf Herausforderungen eingehen, jedoch nicht Formatierungs-Probleme eingehen
 ## 2019-08-28
 **Participants**
 - Jonathan
