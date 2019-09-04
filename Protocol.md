@@ -16,12 +16,12 @@
 
 #### TODOs:
 - Bringen unsere drei Optimierungen bei diesen neuen 7 Queries Performance-Verbesserungen?
-- Den Repo-Owner der Queries fragen, was er für Änderungen an den Queries gemacht hat.
+- [x] Den Repo-Owner der Queries fragen, was er für Änderungen an den Queries gemacht hat.
 - vTune benötigt mehr Speicher. Dieser wird heute noch bereitgestellt und Julian schaut sich weiterhin die Parallelisierung an.
-- Nicht weiter mit Validate beschäftigen
-- Fix null-issue im JoinOrderBenchmark, der seit dem TableGenerator-PR vorhanden ist.
-- Fix issue [#1768](https://www.github.com/hyrise/hyrise/issues/1768)
-- abstract_join_ordering_algorithm.cpp, line 54, 82 anpassen
+- [x] Nicht weiter mit Validate beschäftigen
+- [x] Fix null-issue im JoinOrderBenchmark, der seit dem TableGenerator-PR vorhanden ist.
+- [ ] Fix issue [#1768](https://www.github.com/hyrise/hyrise/issues/1768)
+- [ ] abstract_join_ordering_algorithm.cpp, line 54, 82 anpassen: Lässt sich nicht in Kürze lösen
 - Präsentation:
   - WITH query in Memoization-Part erwähnen
   - Auf Herausforderungen, jedoch nicht Formatierungs-Probleme eingehen
