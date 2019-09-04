@@ -15,9 +15,9 @@
 - JoinOrderBenchmark kann aktuell nicht durchgeführt werden. Dies liegt wahrscheinlich an dem TableGeneratorPR
 
 #### TODOs:
-- Bringen unsere drei Optimierungen bei diesen neuen 7 Queries Performance-Verbesserungen?
+- [ ]Bringen unsere drei Optimierungen bei diesen neuen 7 Queries Performance-Verbesserungen?
 - [x] Den Repo-Owner der Queries fragen, was er für Änderungen an den Queries gemacht hat.
-- vTune benötigt mehr Speicher. Dieser wird heute noch bereitgestellt und Julian schaut sich weiterhin die Parallelisierung an.
+- [ ] vTune benötigt mehr Speicher. Dieser wird heute noch bereitgestellt und Julian schaut sich weiterhin die Parallelisierung an.
 - [x] Nicht weiter mit Validate beschäftigen
 - [x] Fix null-issue im JoinOrderBenchmark, der seit dem TableGenerator-PR vorhanden ist.
 - [ ] Fix issue [#1768](https://www.github.com/hyrise/hyrise/issues/1768)
