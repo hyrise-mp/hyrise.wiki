@@ -1,0 +1,3 @@
+- [DS Query 31](https://raw.githubusercontent.com/hyrise-mp/tpcds-result-reproduction/master/query_qualification/31.sql)
+- [DS Query 35](https://raw.githubusercontent.com/hyrise-mp/tpcds-result-reproduction/master/query_qualification/31.sql)
+- [DS Query 93](https://raw.githubusercontent.com/hyrise-mp/tpcds-result-reproduction/master/query_qualification/31.sql)
