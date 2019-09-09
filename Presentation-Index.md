@@ -1,4 +1,4 @@
-- [DS Query 31](https://raw.githubusercontent.com/hyrise-mp/tpcds-result-reproduction/master/query_qualification/31.sql)
-- [DS Query 35](https://raw.githubusercontent.com/hyrise-mp/tpcds-result-reproduction/master/query_qualification/31.sql)
-- [DS Query 93](https://raw.githubusercontent.com/hyrise-mp/tpcds-result-reproduction/master/query_qualification/31.sql)
+- [DS Query 31](https://raw.githubusercontent.com/hyrise-mp/tpcds-result-reproduction/master/query_qualification/31.sql) (Sub-Plan Mem.)
+- [DS Query 35](https://raw.githubusercontent.com/hyrise-mp/tpcds-result-reproduction/master/query_qualification/35.sql) (OR to Union)
+- [DS Query 93](https://raw.githubusercontent.com/hyrise-mp/tpcds-result-reproduction/master/query_qualification/93.sql) ()
 - [DS Query 42](https://raw.githubusercontent.com/hyrise-mp/tpcds-result-reproduction/master/query_qualification/42.sql)
